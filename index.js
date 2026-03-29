@@ -3,7 +3,7 @@
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
 lib.ssMetadata = [
-		{name:"index_atlas_1", frames: [[1577,182,93,67],[1577,0,145,90],[1762,471,200,140],[1762,613,200,140],[1577,92,102,88],[1762,319,193,150],[1681,92,59,64],[1282,0,293,381],[1964,319,59,59],[0,722,470,207],[1282,383,478,226],[1282,611,478,226],[1762,0,246,317],[0,0,1280,720],[1681,158,63,57],[472,722,470,207]]}
+		{name:"index_atlas_1", frames: [[1533,285,93,67],[1282,285,145,90],[944,722,200,140],[1146,839,200,140],[1429,285,102,88],[1762,702,193,150],[1628,285,59,64],[1717,0,293,381],[1146,722,59,59],[0,722,470,207],[1282,383,478,226],[1282,611,478,226],[1762,383,246,317],[1282,0,433,283],[0,0,1280,720],[1957,702,63,57],[1348,839,102,117],[472,722,470,207]]}
 ];
 
 
@@ -27,14 +27,14 @@ lib.ssMetadata = [
 
 
 
-(lib.CachedBmp_59 = function() {
+(lib.CachedBmp_4 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_58 = function() {
+(lib.CachedBmp_3 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
@@ -118,23 +118,37 @@ lib.ssMetadata = [
 
 
 
-(lib.Bitmap2 = function() {
+(lib.Bitmap19 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(13);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Bitmap5 = function() {
+(lib.Bitmap2 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(14);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Bitmap9 = function() {
+(lib.Bitmap5 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(15);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Bitmap6 = function() {
+	this.initialize(ss["index_atlas_1"]);
+	this.gotoAndStop(16);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Bitmap9 = function() {
+	this.initialize(ss["index_atlas_1"]);
+	this.gotoAndStop(17);
 }).prototype = p = new cjs.Sprite();
 // helper functions:
 
@@ -153,6 +167,98 @@ function getMCSymbolPrototype(symbol, nominalBounds, frameBounds) {
 	prototype.frameBounds = frameBounds;
 	return prototype;
 	}
+
+
+(lib.Tween190 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.instance = new lib.Bitmap6();
+	this.instance.setTransform(-51,-58.5);
+
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(-51,-58.5,102,117);
+
+
+(lib.Tween189 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.instance = new lib.Bitmap6();
+	this.instance.setTransform(-51,-58.5);
+
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(-51,-58.5,102,117);
+
+
+(lib.Tween188 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.instance = new lib.Bitmap6();
+	this.instance.setTransform(-51,-58.5);
+
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(-51,-58.5,102,117);
+
+
+(lib.Tween187 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.instance = new lib.Bitmap6();
+	this.instance.setTransform(-51,-58.5);
+
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(-51,-58.5,102,117);
 
 
 (lib.translateBtn = function(mode,startPosition,loop,reversed) {
@@ -316,7 +422,7 @@ if (reversed == null) { reversed = false; }
 	this.shape.setTransform(30,30);
 
 	this.shape_1 = new cjs.Shape();
-	this.shape_1.graphics.f("#0099FF").s().p("AjTDUQgngogXguQgag6AAhEQAAh7BYhYQBYhYB7AAQB8AABYBYQBYBYAAB7QAAB8hYBYQgcAcgfAUQhEAohVAAQh7AAhYhYg");
+	this.shape_1.graphics.f("rgba(0,153,255,0)").s().p("AjTDUQgngogXguQgag6AAhEQAAh7BYhYQBYhYB7AAQB8AABYBYQBYBYAAB7QAAB8hYBYQgcAcgfAUQhEAohVAAQh7AAhYhYg");
 	this.shape_1.setTransform(30,30);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.shape_1},{t:this.shape}]}).wait(1));
@@ -365,7 +471,7 @@ if (reversed == null) { reversed = false; }
 	this.shape.setTransform(20.45,20.45);
 
 	this.shape_1 = new cjs.Shape();
-	this.shape_1.graphics.f("#FFFF00").s().p("AiPCRQgbgbgQghQgRgmgBgvQAAhUA9g7QA7g9BUAAQBUAAA9A9QA7A7AABUQAABUg7A9QgUASgVAOQgvAbg5AAQhUAAg7g7g");
+	this.shape_1.graphics.f("rgba(255,255,0,0)").s().p("AiPCRQgbgbgQghQgRgmgBgvQAAhUA9g7QA7g9BUAAQBUAAA9A9QA7A7AABUQAABUg7A9QgUASgVAOQgvAbg5AAQhUAAg7g7g");
 	this.shape_1.setTransform(20.45,20.45);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.shape_1},{t:this.shape}]}).wait(1));
@@ -373,6 +479,33 @@ if (reversed == null) { reversed = false; }
 	this._renderFirstFrame();
 
 }).prototype = getMCSymbolPrototype(lib.start_dot, new cjs.Rectangle(-1,-1,42.9,42.9), null);
+
+
+(lib.shape_small_a = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.shape = new cjs.Shape();
+	this.shape.graphics.f().s("rgba(51,51,51,0)").ss(1,1,1).p("AZba5IAAAuIlSAAIAAg9Ik/AAIAAm+IhQAAIAAkZIjdAAIgfAAIAAg3IkOAAIAApaIDoAAIAAkPIAbAAAVIaqIETAAIAAAPAWEUTIFqAAIAAGmIiTAAAGL6kIFcAAIAABcIAABYIhKAAI2SAAIAAgRIg9AAIAAgnIAAg/IA9AAIAAg9IDOAAIAAgwICEAAIAZAAIAABNALn5IIEZAAIAAU/IAcAAIAAE2IAAAlIgiAAIgcAAIAAlbIAiAAAKdw0IAAm8AjG77IJRAAIAABXIpRAAAKjBUIgwAAIAAghIAAnWIAqAAIAGAAIAAH3IAADuIAAA4IhLAAIAAg4AQcAtIAcAAIAAEVIAAAmIg+AAIAAgmIgwAAIAAJaIgmAAIAAA3IAmAAIAmAAIAAEZIgmAAAKdmjIAAqRI1HAAIAABEIh0AAIg8AAIAAhYIA8AAIB0AAIAAAUAjG77IAABXIAAAdIjEAAIAAAHIidAAIAAgkAmj7UIAAgnIDdAAAr15nIApAAIAABmIgpAAAvCyZICkAAIAABRAvfsoIAAgYIBRAAIAAAYIAAA5Ig0AAIAAFcIjKAAIhfAAIAApJIh2AAIAAhYIAAiCIB2AAIAAiCIBfAAIAAjwIFaAAAsevwIAADIIhwAAAyM04IDKAAIAACfA1eVSImPAAMAAAgmGIGMAAAvfsoIg1AAIAAlxIBSAAAzrvcIAAhYAvCrvIgdAAIAAg5AyMP7Ig3AAIAAhaIA3AAIBZAAIAABJIAAARgAyMUEIAsAAIAAD+IgsAAAutZrIjfAAIAAhpIjSAAIAAiwIAAhOIDSAAIAAkJAsUTvIA8AAIAAA8Ig8AAgAsUZrIiZAAAsUZrIAAlAAsUa9IiZAAIAAhSAlDbXIAAAlInRAAIAAg/IAAhSArYUrIGVAAIESAAIAAhkICHAAIAAhQIBOAAIAAhLIBLAAIAABLIhLAAAlDbXIAAmsAwzPqIEfAAIAAEFAQ4FCIEQAAIAAOQIA8AAIAABBIAAAYIg8AAIgdAAIAAhZIAdAAAKjFCIEnAAAOkPTIgqAAAPKPTIAAg3ADvR3IAEAAIAAjbIB9AAIAAHVIAAD6IkIAAIgSAAIAAkgIiHAAIAAggABWTHIAoAAIAACEIgoAAAFwVxIh9AAIAAj6ABoZrIAABsImrAAAVIaqIg/AAAVIaqIAAl/AOkOcIkmAAAKdPTIAAGeIktAAAP6FCIAAjwAyMmTIAAU0");
+	this.shape.setTransform(177.425,178.775);
+
+	this.shape_1 = new cjs.Shape();
+	this.shape_1.graphics.f("rgba(179,179,179,0)").s().p("AsUb8IAAg/IAAhSIAAlAIAAFAIiZAAICZAAIAABSIiZAAIAAhSIjfAAIAAhpIjSAAIAAiwImPAAMAAAgmGIGMAAIAABYIB2AAIh2AAIAAhYIAAiCIB2AAIAAiCIBfAAIAAjwIFaAAIAAg/IA9AAIApAAIAABmIgpAAIApAAIAAhmIgpAAIAAg9IDOAAIAAAkICdAAIAAgHIDEAAIAAgdIAAhXIJRAAIAABXIFcAAIAABcIAABYIhKAAIBKAAIAAhYIEZAAIAAU/IAcAAIAAE2IAcAAIAAEVIAAAmIg+AAIAAgmIAAjwIgcAAIAAlbIAiAAIgiAAIAAFbIAcAAIAADwIgwAAIknAAIAAA4IhLAAIAAg4IAAA4IBLAAIAAg4IEnAAIAwAAIAAAmIA+AAIAAgmIEQAAIAAOQIgdAAIAABZIAdAAIA8AAIAAgYIAAAYIg8AAIgdAAIAAhZIAdAAIA8AAIAABBIFqAAIAAGmIiTAAIAAgPIkTAAIAAl/IAAF/Ig/AAIA/AAIETAAIAAAPIAAAuIlSAAIAAg9Ik/AAIAAm+IhQAAIAAkZIjdAAIgfAAIAAg3IkOAAIAApaIDoAAIAAkPIAbAAIAAAhIAwAAIgwAAIAAghIAAnWIAqAAIAGAAIAAH3IAAn3IgGAAIAAqRIAAm8I2SAAIAAgRIg9AAIAAgnIAAAnIA9AAIAAARIWSAAIAAG8I1HAAIAAgUIh0AAIAAhRIikAAIAAifIjKAAIDKAAIAACfICkAAIAABRIg8AAIAABYIA8AAIAADIIhwAAIAAgYIhRAAIAAAYIg1AAIAAlxIBSAAIhSAAIAAFxIA1AAIAAA5IAdAAIAAFcIjKAAIhfAAIAApJIAAJJIBfAAIAAU0IBZAAIAABJIEfAAIAAEFIA8AAIAAA8Ig8AAIAAg8IAAA8IA8AAIGVAAIESAAIAAhkICHAAIAoAAIAACEIgoAAIAoAAIAAiEIgoAAIAAhQIBOAAIAAhLIBLAAIAABLIhLAAIBLAAIAEAAIAAjbIB9AAIEOAAIAAA3IAfAAIAAGeIktAAIAAnVIAAHVIh9AAIAAj6IAAD6IB9AAIAAD6IkIAAIgSAAIAAkgIiHAAIAAggIAAAgICHAAIAAEgIASAAIAABsImrAAIAAmsIAAGsIAAAlgAxgYCIAAj+IgsAAIjSAAIAABOIAAhOIDSAAIAsAAIAAD+IgsAAgAyMUEIAAkJIg3AAIAAhaIA3AAIg3AAIAABaIA3AAgAPwTsIAAkZIgmAAIAAg3IAAA3IgmAAIAAg3IAmAAIgmAAIAAA3IgqAAIAqAAIAmAAIAmAAIAAEZIgmAAgAwzP7IAAgRIAAARIhZAAgAPKOcIAApagAOkOcIkmAAgAKjFCIAAjugAQcBSIAAglIAAAlIgiAAgAzrvcIAAhYgAGL6kIpRAAgAVIaqgABoZrgAFwVxgAPKPTgAP6FCgAyMmTgAvCrvIgdAAIAAg5IAAgYIBRAAIAAAYIAAA5gAvCrvgAsevwIg8AAIAAhYIA8AAIB0AAIAAAUIAABEgAsexIgAvCyZgAKd3wgAon6AIAAgkIAAgwICEAAIAZAAIAABNIAAAHgAmK6HIAAhNIgZAAIAAgnIDdAAIAABXIAAAdgAmK6Hg");
+	this.shape_1.setTransform(177.425,178.775);
+
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.shape_1},{t:this.shape}]}).wait(1));
+
+	this._renderFirstFrame();
+
+}).prototype = getMCSymbolPrototype(lib.shape_small_a, new cjs.Rectangle(-1,-1,356.9,359.6), null);
 
 
 (lib.shape_A = function(mode,startPosition,loop,reversed) {
@@ -388,7 +521,7 @@ if (reversed == null) { reversed = false; }
 
 	// Layer_1
 	this.shape = new cjs.Shape();
-	this.shape.graphics.f().s("rgba(51,51,51,0)").ss(1,1,1).p("AQEQwIAAgRAQER5IAAhJICzhJIAACyIizAAgAiauQIAAAAIAAlnIBiAAIADAAIEBAAIAAFnIgzAAIAAAaICTAAIAAB5IiNAAIgjAAIkDAAIkYK1Aiat2IAAgaAiHr9IhMAAIiWAAIAAh5IDFAAIAKAAIEzAAACZuQIkzAAAEFm1IiJlIArGFpIAAhtIAAjvIB6AAIAADMIAABaIhTAAIAAA2IBTAAIRIAAIAACSI1ZAAIAAiSICXAAIAnAAAwnHbIAAAHIiNAAIAAgHIh0AAIAAjfIEOAAIFUAAAwaHbIgNAAIiNAAAtdH7Ii9AAIAAggIAAjfAvuSVIkFAAIAAi9IEmAAIAAAlIBqAAIAAAiIAACKIh+AAIgNAAIAAgUIAAiYIAhAAAtjSpIAABPIh+AAIAAAAIAAhPAPCQfIAAgcIBCAAQgrAfgXATIAAgWIgfAAIAAAtIAHAAAPCRMIgYAAAPCQ1QgTAQgFAHQgJAMAhgMIAAAtIBCAAAUpLsIqwAAAJ5FpIKwAAAPCRMIBCgc");
+	this.shape.graphics.f().s("rgba(51,51,51,0)").ss(1,1,1).p("AQER5IAAhJICzhJIAACyIizAAgAQEQwIAAgRAiauQIAAAAIAAlnIBiAAIADAAIEBAAIAAFnIgzAAIAAAaICTAAIAAB5IiNAAIgjAAIkDAAIhMAAIiWAAIAAh5IDFAAIAKAAgACZuQIkzAAAiat2IEzAAAiHr9IkYK1AEFm1IiJlIArGFpIAAhtIAAjvIB6AAIAADMIAABaIhTAAIAAA2IBTAAIRIAAIAACSI1ZAAIAAiSICXAAIAnAAAwnHbIAAAHIiNAAIAAgHIh0AAIAAjfIEOAAIFUAAAwaHbIgNAAIiNAAAtdH7Ii9AAIAAggIAAjfAvuSVIkFAAIAAi9IEmAAIAAAlIBqAAIAAAiIAACKIh+AAIgNAAIAAgUIAAiYIAhAAAtjSpIAABPIh+AAIAAAAIAAhPAPCQfIAAgcIBCAAQgrAfgXATIAAgWIgfAAIAAAtIAHAAAPCRMIgYAAAPCQ1QgTAQgFAHQgJAMAhgMIAAAtIBCAAAUpLsIqwAAAJ5FpIKwAAAPCRMIBCgc");
 	this.shape.setTransform(223.8,195.025);
 
 	this.shape_1 = new cjs.Shape();
@@ -400,7 +533,7 @@ if (reversed == null) { reversed = false; }
 	this.shape_2.setTransform(41.25,538.925);
 
 	this.shape_3 = new cjs.Shape();
-	this.shape_3.graphics.f("rgba(179,179,179,0.008)").s().p("EgiSAoDIAAgKImrAAQJ54mJY2DQDnofDioIQCIk4CHkxIBojpIAqhgIAxhsIDugNIJFCrMAPbAg0IBOAAIAAClMASzAn+ItoAAIsw+UIBDAAIAAAgICyAAIAAiyIiyBJIAAgRIAAARIhDAcIAAgXQAXgTAsgfIhDAAIAAAcIgeAAI8GAAIAAgiIhqAAIAAglIknAAIAAC9IEFAAIAAAUIAOAAIgOAAIAAgUIAAiYIAiAAIgiAAIAACYIkFAAIAAi9IEnAAIAAAlIBqAAIAAAiIAACKIh+AAIB+AAIAABPIh+AAIAAgBIrreZgAv8JqIAAhOgAUNBfIqwAAgAHgiRIAAiSIB9AAInaxnICNAAIAAh5IiTAAIAAgaIA0AAIAAlnIkBAAIjBnKIgDABIDAHJIAEAAIEBAAIAAFnIg0AAIkzAAIEzAAIAAAaICTAAIAAB5IiNAAIgjAAIkDAAIhLAAIiXAAIAAh5IDFAAIAKAAIEzAAIkzAAIAAgaIAAAAIAAlnIBiAAIhiAAIAAFnIgKAaIjFAAIAAB5ICXAAIl5PXIAAjMIh6AAIAADvIlUAAIkOAAIAADfIB0AAIAAAHICMAAIAAgHIAOAAIAAAgIC9AAgAUNkjIqwAAgAt+IcgAt4iRIAAiSICXAAIiXAAIAACSIi9AAIAAggIAAjfIAADfIgOAAIiMAAIh0AAIAAjfIEOAAIFUAAIAABtIAAhtIAAjvIB6AAIAADMIAABaIhUAAIAAA2IgmAAIAmAAIAAg2IBUAAIAAA2IRHAAIAACSgApnkjIhUAAgAt4iRgAzPiqIAAgHICMAAIAAAHgAxDixgArhmQgAju2KgAB94dg");
+	this.shape_3.graphics.f("rgba(179,179,179,0.008)").s().p("EgiSAoDIAAgKImrAAQJ54mJY2DQDnofDioIQCIk4CHkxIBojpIAqhgIAxhsIDugNIJFCrMAPbAg0IBOAAIAAClMASzAn+ItoAAIsw+UIBDAAIAAAgICyAAIAAiyIiyBJIAAgRIAAARIhDAcIAAgXQAXgTAsgfIhDAAIAAAcIgeAAI8GAAIAAgiIhqAAIAAglIknAAIAAC9IEFAAIAAAUIAOAAIgOAAIAAgUIAAiYIAiAAIgiAAIAACYIkFAAIAAi9IEnAAIAAAlIBqAAIAAAiIAACKIh+AAIB+AAIAABPIh+AAIAAgBIrreZgAv8JqIAAhOgAUNBfIqwAAgAHgiRIAAiSIB9AAInaxnICNAAIAAh5IiTAAIAAgaIA0AAIAAlnIkBAAIEBAAIAAFnIg0AAIAAAaICTAAIAAB5IiNAAIgjAAIkDAAIhLAAIiXAAIAAh5IDFAAIjFAAIAAB5ICXAAIl5PXIAAjMIh6AAIAADvIlUAAIkOAAIAADfIB0AAIAAAHICMAAIAAgHIAOAAIAAAgIC9AAgAUNkjIqwAAgAB94DIkzAAgAjA4DIAKAAIAAgaIEzAAIkzAAIAAAAgAi24dIAAlnIBiAAIAEAAIjBnKIgDABIDAHJIhiAAgAt+IcgAt4iRIAAiSICXAAIiXAAIAACSIi9AAIAAggIAAjfIAADfIgOAAIiMAAIh0AAIAAjfIEOAAIFUAAIAABtIAAhtIAAjvIB6AAIAADMIAABaIhUAAIAAA2IgmAAIAmAAIAAg2IBUAAIAAA2IRHAAIAACSgApnkjIhUAAgAt4iRgAzPiqIAAgHICMAAIAAAHgAxDixgArhmQgACD2KgAju2Kg");
 	this.shape_3.setTransform(226.5875,260.325);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.shape_3},{t:this.shape_2},{t:this.shape_1},{t:this.shape}]}).wait(1));
@@ -540,6 +673,85 @@ if (reversed == null) { reversed = false; }
 p.nominalBounds = new cjs.Rectangle(0,0,63,57);
 
 
+(lib.Symbol226 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.instance = new lib.Tween189("synched",0);
+
+	this.instance_1 = new lib.Tween190("synched",0);
+	this.instance_1.setTransform(213,-0.5);
+
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance}]}).to({state:[{t:this.instance_1}]},19).wait(1));
+	this.timeline.addTween(cjs.Tween.get(this.instance).to({_off:true,x:213,y:-0.5},19).wait(1));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(-51,-59,315,117.5);
+
+
+(lib.Symbol225 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.instance = new lib.Tween187("synched",0);
+	this.instance.setTransform(0,-42.85);
+
+	this.instance_1 = new lib.Tween188("synched",0);
+	this.instance_1.setTransform(-2.9,362.25);
+
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance}]}).to({state:[{t:this.instance_1}]},24).wait(1));
+	this.timeline.addTween(cjs.Tween.get(this.instance).to({_off:true,x:-2.9,y:362.25},24).wait(1));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(-53.9,-101.3,104.9,522.1);
+
+
+(lib.path_small_a = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.shape_small_a = new lib.shape_small_a();
+	this.shape_small_a.name = "shape_small_a";
+	this.shape_small_a.setTransform(352.5,339.15,1,1,0,0,0,177.4,178.8);
+
+	this.instance = new lib.Bitmap19();
+	this.instance.setTransform(0,0,1.9238,2.4134);
+
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance},{t:this.shape_small_a}]}).wait(1));
+
+	this._renderFirstFrame();
+
+}).prototype = getMCSymbolPrototype(lib.path_small_a, new cjs.Rectangle(0,0,833,683), null);
+
+
 (lib.path_A = function(mode,startPosition,loop,reversed) {
 if (loop == null) { loop = true; }
 if (reversed == null) { reversed = false; }
@@ -586,14 +798,14 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.CachedBmp_59();
+	this.instance = new lib.CachedBmp_4();
 	this.instance.setTransform(36.5,18.7,0.5,0.5);
 
 	this.instance_1 = new lib.Path_1();
 	this.instance_1.setTransform(51,44,1,1,0,0,0,51,44);
 	this.instance_1.compositeOperation = "multiply";
 
-	this.instance_2 = new lib.CachedBmp_58();
+	this.instance_2 = new lib.CachedBmp_3();
 	this.instance_2.setTransform(24.1,14.75,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_2},{t:this.instance_1},{t:this.instance}]}).wait(1));
@@ -616,7 +828,7 @@ if (reversed == null) { reversed = false; }
 	props.reversed = reversed;
 	cjs.MovieClip.apply(this,[props]);
 
-	this.actionFrames = [0,1,2,5];
+	this.actionFrames = [0,1,2,6,7];
 	// timeline functions:
 	this.frame_0 = function() {
 		createjs.Touch.enable(stage);
@@ -762,9 +974,36 @@ if (reversed == null) { reversed = false; }
 		
 		var gameStage = this;
 		
+		// ==============================
+		// POINTERS
+		// ==============================
+		var pointer1 = gameStage.pointer_1;
+		var pointer2 = gameStage.pointer_2;
+		var pointer3 = gameStage.pointer_3;
+		
+		pointer1.visible = false;
+		pointer2.visible = false;
+		pointer3.visible = false;
+		
+		function showPointer(phase){
+		    pointer1.visible = (phase === 1);
+		    pointer2.visible = (phase === 2);
+		    pointer3.visible = (phase === 3);
+		    stage.update();
+		}
+		
+		function hidePointers(){
+		    pointer1.visible = false;
+		    pointer2.visible = false;
+		    pointer3.visible = false;
+		    stage.update();
+		}
+		
+		// ==============================
 		gameStage.success.visible = false;
 		gameStage.fail.visible = false;
 		gameStage.nextBtn_2.visible = false;
+		
 		createjs.Sound.stop();
 		window.playBG();
 		
@@ -773,22 +1012,20 @@ if (reversed == null) { reversed = false; }
 		var drawLine = new createjs.Shape();
 		gameStage.addChild(drawLine);
 		
-		var wrongLine = new createjs.Shape();
-		gameStage.addChild(wrongLine);
-		
 		var drawing = false;
-		var wrongDrawing = false;
 		var oldPos = null;
-		var wrongOldPos = null;
-		var drawLength = 0;
-		var correctLength = 0;
+		
 		var strokeSize = 28;
 		var resultShown = false;
-		var hasDrawnInCurrentStep = false;
-		var outsideCount = 0;
-		var currentPhase = 1;
-		var wrongDownListener = null;
+		var hasDrawn = false;
 		
+		var currentPhase = 1;
+		var savedDrawing = null;
+		var isValidStart = false;
+		
+		// ==============================
+		// POSITIONS
+		// ==============================
 		var startDotPos = { x: gameStage.start_dot.x, y: gameStage.start_dot.y };
 		var endDotPos   = { x: gameStage.end_dot.x,   y: gameStage.end_dot.y   };
 		var stopA1Pos   = { x: gameStage.stop_A_1.x,  y: gameStage.stop_A_1.y  };
@@ -796,108 +1033,70 @@ if (reversed == null) { reversed = false; }
 		var stopA3Pos   = { x: gameStage.stop_A_3.x,  y: gameStage.stop_A_3.y  };
 		var stopA4Pos   = { x: gameStage.stop_A_4.x,  y: gameStage.stop_A_4.y  };
 		
-		var hitRange = {
-		    start: { w: 100, h: 100 },
-		    stop:  { w: 80,  h: 80  },
-		    end:   { w: 120, h: 120 }
-		};
-		
 		// ==============================
-		// دالة مساعدة
-		// ==============================
-		function isInsideRange(savedPos, range) {
+		function isInside(pos, range){
 		    var pt = gameStage.globalToLocal(stage.mouseX, stage.mouseY);
 		    return (
-		        pt.x >= savedPos.x - range.w / 2 &&
-		        pt.x <= savedPos.x + range.w / 2 &&
-		        pt.y >= savedPos.y - range.h / 2 &&
-		        pt.y <= savedPos.y + range.h / 2
+		        pt.x >= pos.x - range &&
+		        pt.x <= pos.x + range &&
+		        pt.y >= pos.y - range &&
+		        pt.y <= pos.y + range
 		    );
 		}
 		
 		// ==============================
-		// الرسم الخاطئ
-		// ==============================
-		function startWrongDraw() {
-		    if (wrongDrawing || resultShown) return;
-		    wrongDrawing = true;
-		    wrongOldPos = gameStage.globalToLocal(stage.mouseX, stage.mouseY);
-		
-		    createjs.Ticker.on("tick", wrongDrawTick);
-		    stage.on("stagemouseup", wrongDrawStop);
+		function saveDrawing(){
+		    savedDrawing = drawLine.graphics.clone();
 		}
 		
-		function wrongDrawTick() {
-		    if (!wrongDrawing) return;
-		
-		    var pos = gameStage.globalToLocal(stage.mouseX, stage.mouseY);
-		    var pt  = gameStage.path_A.globalToLocal(stage.mouseX, stage.mouseY);
-		
-		    if (!gameStage.path_A.hitTest(pt.x, pt.y)) {
-		        wrongDrawStop();
-		        return;
+		function restoreDrawing(){
+		    if(savedDrawing){
+		        drawLine.graphics = savedDrawing.clone();
+		    }else{
+		        drawLine.graphics.clear();
 		    }
-		
-		    wrongLine.graphics
-		        .setStrokeStyle(strokeSize, "round", "round")
-		        .beginStroke("#164966")
-		        .moveTo(wrongOldPos.x, wrongOldPos.y)
-		        .lineTo(pos.x, pos.y);
-		
-		    wrongOldPos = pos;
 		    stage.update();
 		}
 		
-		function wrongDrawStop() {
-		    wrongDrawing = false;
-		    createjs.Ticker.off("tick", wrongDrawTick);
-		    stage.off("stagemouseup", wrongDrawStop);
-		
-		    setTimeout(function () {
-		        wrongLine.graphics.clear();
-		        stage.update();
-		        showResult("fail");
-		    }, 300);
+		// ==============================
+		function cleanup(){
+		    stage.removeAllEventListeners("stagemousedown");
+		    stage.removeAllEventListeners("stagemouseup");
+		    stage.removeAllEventListeners("stagemousemove");
 		}
 		
 		// ==============================
-		// الرسم الصحيح
+		// DRAW
 		// ==============================
-		function beginDraw() {
+		function beginDraw(){
+		
+		    cleanup();
+		    hidePointers();
+		
 		    drawing = true;
-		    hasDrawnInCurrentStep = false;
-		    outsideCount = 0;
+		    hasDrawn = false;
+		
 		    oldPos = gameStage.globalToLocal(stage.mouseX, stage.mouseY);
+		
 		    stage.on("stagemousemove", drawMove);
 		}
 		
-		function drawMove() {
-		    if (!drawing) return;
+		function drawMove(){
+		
+		    if(!drawing) return;
 		
 		    var pos = gameStage.globalToLocal(stage.mouseX, stage.mouseY);
 		    var pt  = gameStage.path_A.globalToLocal(stage.mouseX, stage.mouseY);
 		
-		    if (!gameStage.path_A.hitTest(pt.x, pt.y)) {
-		        outsideCount++;
-		        if (outsideCount > 5) {
-		            outsideCount = 0;
-		            drawing = false;
-		            stage.off("stagemousemove", drawMove);
-		        }
+		    if(!gameStage.path_A.hitTest(pt.x, pt.y)){
+		        stopDraw();
 		        return;
 		    }
 		
-		    outsideCount = 0;
-		    hasDrawnInCurrentStep = true;
-		
-		    var dx = pos.x - oldPos.x;
-		    var dy = pos.y - oldPos.y;
-		    var dist = Math.sqrt(dx * dx + dy * dy);
-		    drawLength    += dist;
-		    correctLength += dist;
+		    hasDrawn = true;
 		
 		    drawLine.graphics
-		        .setStrokeStyle(strokeSize, "round", "round")
+		        .setStrokeStyle(strokeSize,"round","round")
 		        .beginStroke("#164966")
 		        .moveTo(oldPos.x, oldPos.y)
 		        .lineTo(pos.x, pos.y);
@@ -906,221 +1105,281 @@ if (reversed == null) { reversed = false; }
 		    stage.update();
 		}
 		
-		function stopDrawing() {
+		function stopDraw(){
 		    drawing = false;
-		    outsideCount = 0;
-		    stage.off("stagemousemove", drawMove);
+		    stage.removeAllEventListeners("stagemousemove");
 		}
 		
 		// ==============================
-		// showResult
+		// RESULT
 		// ==============================
-		function showResult(result) {
-		    if (resultShown) return;
+		function showFail(){
+		
+		    if(resultShown) return;
+		
 		    resultShown = true;
-		    stopDrawing();
 		
-		    if (result === "success") {
-		        gameStage.success.visible = true;
-		        stage.update();
-				gameStage.nextBtn_2.visible = true;
-		
-		    } else {
-		        gameStage.fail.visible = true;
-		        stage.update();
-		        setTimeout(function () {
-		            gameStage.fail.visible = false;
-		            stage.update();
-		            resetAll();
-		        }, 2000);
-		    }
-		}
-		
-		// ==============================
-		// إعادة الضبط الكامل → tracing_A
-		// ==============================
-		function resetAll() {
-		    drawLine.graphics.clear();
-		    wrongLine.graphics.clear();
-		    drawLength = 0;
-		    correctLength = 0;
-		    drawing = false;
-		    wrongDrawing = false;
-		    hasDrawnInCurrentStep = false;
-		    resultShown = false;
-		    outsideCount = 0;
-		    currentPhase = 1;
-		
-		    createjs.Ticker.off("tick", wrongDrawTick);
-		    stage.off("stagemousemove", drawMove);
-		    stage.off("stagemouseup",   wrongDrawStop);
-		
-		    // ← إزالة listener الخاطئ القديم
-		    if (wrongDownListener) {
-		        stage.off("stagemousedown", wrongDownListener);
-		        wrongDownListener = null;
-		    }
-		
-		    gameStage.start_dot.removeAllEventListeners("mousedown");
-		
-		    gameStage.gotoAndStop("tracing_A");
+		    gameStage.fail.visible = true;
 		    stage.update();
 		
-		    startPhase1();
+		    setTimeout(function(){
+		        gameStage.fail.visible = false;
+		        resultShown = false;
+		        resetPhase();
+		    },1500);
 		}
 		
-		// ======================================================
-		// المرحلة 1: start_dot → stop_A_1
-		// ======================================================
-		function startPhase1() {
-		    currentPhase = 1;
+		function showSuccess(){
 		
-		    // ضغط خاطئ على المسار من غير start_dot
-		    wrongDownListener = stage.on("stagemousedown", function onWrongDown() {
-		        if (resultShown || drawing || wrongDrawing) return;
+		    hidePointers();
 		
-		        var pt = gameStage.path_A.globalToLocal(stage.mouseX, stage.mouseY);
-		        if (!gameStage.path_A.hitTest(pt.x, pt.y)) return;
+		    gameStage.success.visible = true;
+		    gameStage.nextBtn_2.visible = true;
 		
-		        var sdPt = gameStage.start_dot.globalToLocal(stage.mouseX, stage.mouseY);
-		        if (gameStage.start_dot.hitTest(sdPt.x, sdPt.y)) return;
+		    stage.update();
+		}
 		
-		        stage.off("stagemousedown", wrongDownListener);
-		        wrongDownListener = null;
-		        startWrongDraw();
+		// ==============================
+		function resetPhase(){
+		
+		    cleanup();
+		
+		    drawing = false;
+		    hasDrawn = false;
+		
+		    if(currentPhase === 1){
+		        drawLine.graphics.clear();
+		        savedDrawing = null;
+		    }else{
+		        restoreDrawing();
+		    }
+		
+		    showPointer(currentPhase);
+		
+		    stage.update();
+		    startPhase(currentPhase);
+		}
+		
+		// ==============================
+		// PHASE CONTROLLER
+		// ==============================
+		function startPhase(phase){
+		
+		    currentPhase = phase;
+		
+		    showPointer(phase);
+		
+		    if(phase === 1) phase1();
+		    if(phase === 2) phase2();
+		    if(phase === 3) phase3();
+		    if(phase === 4) phase4(); // 🔥
+		}
+		
+		// ==============================
+		// PHASE 1
+		// ==============================
+		function phase1(){
+		
+		    stage.on("stagemousedown", function(){
+		
+		        isValidStart = isInside(startDotPos,80);
+		        beginDraw();
+		
+		        stage.on("stagemouseup", function(){
+		
+		            stopDraw();
+		
+		            if(!hasDrawn) return;
+		
+		            if(!isValidStart){ showFail(); return; }
+		
+		            if(isInside(stopA1Pos,80)){
+		                saveDrawing();
+		                gameStage.gotoAndStop(gameStage.currentFrame + 1);
+		                startPhase(2);
+		            }else{
+		                showFail();
+		            }
+		        });
+		    });
+		}
+		
+		// ==============================
+		// PHASE 2
+		// ==============================
+		function phase2(){
+		
+		    stage.on("stagemousedown", function(){
+		
+		        isValidStart = isInside(stopA2Pos,80);
+		        beginDraw();
+		
+		        stage.on("stagemouseup", function(){
+		
+		            stopDraw();
+		
+		            if(!isValidStart){ showFail(); return; }
+		
+		            if(isInside(stopA3Pos,80)){
+		                saveDrawing();
+		                gameStage.gotoAndStop(gameStage.currentFrame + 1);
+		                startPhase(3);
+		            }else{
+		                showFail();
+		            }
+		        });
+		    });
+		}
+		
+		// ==============================
+		// PHASE 3 (يقف عند success)
+		// ==============================
+		function phase3(){
+		
+		    stage.on("stagemousedown", function(){
+		
+		        isValidStart = isInside(stopA4Pos,80);
+		        beginDraw();
+		
+		        stage.on("stagemouseup", function(){
+		
+		            stopDraw();
+		
+		            if(!isValidStart){ showFail(); return; }
+		
+		            if(isInside(endDotPos,100)){
+		                showSuccess(); // 🔥 مفيش انتقال
+		            }else{
+		                showFail();
+		            }
+		        });
+		    });
+		}
+		
+		// ==============================
+		// 🔥 PHASE 4 (FULL TRACE بنفس الترتيب)
+		// ==============================
+		function phase4(){
+		
+		    cleanup();
+		    hidePointers();
+		
+		    gameStage.start_dot.visible = false;
+		    gameStage.stop_A_1.visible = false;
+		    gameStage.stop_A_2.visible = false;
+		    gameStage.stop_A_3.visible = false;
+		    gameStage.stop_A_4.visible = false;
+		    gameStage.end_dot.visible   = false;
+		
+		    var step = 1;
+		    var drawingLocal = false;
+		    var localOldPos = null;
+		
+		    stage.on("stagemousedown", function(){
+		
+		        // =========================
+		        // CHECK START POINT
+		        // =========================
+		        if(step === 1 && !isInside(startDotPos,80)){ showFail(); return; }
+		        if(step === 2 && !isInside(stopA2Pos,80)){ showFail(); return; }
+		        if(step === 3 && !isInside(stopA4Pos,80)){ showFail(); return; }
+		
+		        drawingLocal = true;
+		
+		        localOldPos = gameStage.globalToLocal(stage.mouseX, stage.mouseY);
+		
+		        stage.on("stagemousemove", moveDraw);
+		        stage.on("stagemouseup", stopDrawLocal);
 		    });
 		
-		    gameStage.start_dot.on("mousedown", function onStart() {
-		        if (resultShown || wrongDrawing || drawing) return;
-		        gameStage.start_dot.removeAllEventListeners("mousedown");
+		    function moveDraw(){
 		
-		        // إزالة listener الخاطئ عند البدء الصحيح
-		        if (wrongDownListener) {
-		            stage.off("stagemousedown", wrongDownListener);
-		            wrongDownListener = null;
+		        if(!drawingLocal) return;
+		
+		        var pos = gameStage.globalToLocal(stage.mouseX, stage.mouseY);
+		        var pt  = gameStage.path_A.globalToLocal(stage.mouseX, stage.mouseY);
+		
+		        if(!gameStage.path_A.hitTest(pt.x, pt.y)){
+		            stopDrawLocal();
+		            return;
 		        }
 		
-		        beginDraw();
+		        drawLine.graphics
+		            .setStrokeStyle(strokeSize,"round","round")
+		            .beginStroke("#164966")
+		            .moveTo(localOldPos.x, localOldPos.y)
+		            .lineTo(pos.x, pos.y);
 		
-		        var phase1Done = false;
+		        localOldPos = pos;
+		        stage.update();
+		    }
 		
-		        stage.on("stagemouseup", function onUp1() {
-		            if (phase1Done) return;
-		            stage.off("stagemouseup", onUp1);
-		            stopDrawing();
-		            if (!hasDrawnInCurrentStep) return;
+		    function stopDrawLocal(){
 		
-		            if (isInsideRange(stopA1Pos, hitRange.stop)) {
-		                phase1Done = true;
-		                drawLength = 0;
-		                correctLength = 0;
-		                hasDrawnInCurrentStep = false;
+		        drawingLocal = false;
 		
-		                gameStage.gotoAndStop(gameStage.currentFrame + 1);
-		                stage.update();
+		        stage.off("stagemousemove", moveDraw);
+		        stage.off("stagemouseup", stopDrawLocal);
 		
-		                startPhase2();
+		        // =========================
+		        // CHECK END POINT
+		        // =========================
+		        if(step === 1){
 		
-		            } else {
-		                showResult("fail");
+		            if(isInside(stopA1Pos,80)){
+		                step = 2;
+		            }else{
+		                showFail();
 		            }
-		        });
-		    });
-		}
+		        }
 		
-		// ======================================================
-		// المرحلة 2: stop_A_2 → stop_A_3
-		// ======================================================
-		function startPhase2() {
-		    currentPhase = 2;
+		        else if(step === 2){
 		
-		    stage.on("stagemousedown", function onDown2() {
-		        if (resultShown) return;
-		        if (!isInsideRange(stopA2Pos, hitRange.stop)) return;
-		
-		        stage.off("stagemousedown", onDown2);
-		        beginDraw();
-		
-		        var phase2Done = false;
-		
-		        stage.on("stagemouseup", function onUp2() {
-		            if (phase2Done) return;
-		            stage.off("stagemouseup", onUp2);
-		            stopDrawing();
-		
-		            if (isInsideRange(stopA3Pos, hitRange.stop)) {
-		                phase2Done = true;
-		                drawLength = 0;
-		                correctLength = 0;
-		                hasDrawnInCurrentStep = false;
-		
-		                gameStage.gotoAndStop(gameStage.currentFrame + 1);
-		                stage.update();
-		
-		                startPhase3();
-		
-		            } else {
-		                showResult("fail");
+		            if(isInside(stopA3Pos,80)){
+		                step = 3;
+		            }else{
+		                showFail();
 		            }
-		        });
-		    });
-		}
+		        }
 		
-		// ======================================================
-		// المرحلة 3: stop_A_4 → end_dot
-		// ======================================================
-		function startPhase3() {
-		    currentPhase = 3;
+		        else if(step === 3){
 		
-		    stage.on("stagemousedown", function onDown3() {
-		        if (resultShown) return;
-		        if (!isInsideRange(stopA4Pos, hitRange.stop)) return;
-		
-		        stage.off("stagemousedown", onDown3);
-		        beginDraw();
-		
-		        var phase3Done = false;
-		
-		        stage.on("stagemouseup", function onUp3() {
-		            if (phase3Done) return;
-		            stage.off("stagemouseup", onUp3);
-		            stopDrawing();
-		            if (!hasDrawnInCurrentStep) return;
-		
-		            var coverage = drawLength > 0 ? correctLength / drawLength : 0;
-		            if (isInsideRange(endDotPos, hitRange.end) && coverage > 0.8) {
-		                phase3Done = true;
-		                showResult("success");
-		            } else {
-		                showResult("fail");
+		            if(isInside(endDotPos,100)){
+		                showSuccess();
+		            }else{
+		                showFail();
 		            }
-		        });
-		    });
+		        }
+		    }
 		}
-		
-		// ==============================
-		// ابدأ
 		// ==============================
 		gameStage.gotoAndStop("tracing_A");
-		stage.update();
-		startPhase1();
+		startPhase(1);
 		
+		// ==============================
+		// NEXT BUTTON
+		// ==============================
 		gameStage.nextBtn_2.removeAllEventListeners();
-		gameStage.nextBtn_2.addEventListener("click", function () {
+		
+		gameStage.nextBtn_2.addEventListener("click", function(){
+		
 		    if (!window.isMuted) {
 		        createjs.Sound.play("ClickSound");
 		    }
 		
 		    drawLine.graphics.clear();
-		    wrongLine.graphics.clear();
+		    savedDrawing = null;
+		
 		    gameStage.success.visible = false;
 		    gameStage.nextBtn_2.visible = false;
-		    stage.update();
 		
 		    gameStage.gotoAndStop(gameStage.currentFrame + 1);
+		
+		    // 🔥 لو ده فريم المرحلة الرابعة
+		    startPhase(4);
 		});
 	}
-	this.frame_5 = function() {
+	this.frame_6 = function() {
 		this.stop();
 		
 		var gameStage = this;
@@ -1191,9 +1450,9 @@ if (reversed == null) { reversed = false; }
 		// ==============================
 		
 		// 🔥 إزالة Events
-		gameStage.nextBtn_2.removeAllEventListeners();
+		gameStage.nextBtn_3.removeAllEventListeners();
 		
-		gameStage.nextBtn_2.addEventListener("click", function () {
+		gameStage.nextBtn_3.addEventListener("click", function () {
 		    if (!window.isMuted) {
 		        createjs.Sound.play("ClickSound");
 		    }
@@ -1206,12 +1465,12 @@ if (reversed == null) { reversed = false; }
 		// MUTE BUTTON
 		// ==============================
 		
-		gameStage.muteBtn_2.removeAllEventListeners();
+		gameStage.muteBtn.removeAllEventListeners();
 		
 		// ضبط شكل الزر حسب الحالة الحالية
-		gameStage.muteBtn_2.gotoAndStop(window.isMuted ? 1 : 0);
+		gameStage.muteBtn.gotoAndStop(window.isMuted ? 1 : 0);
 		
-		gameStage.muteBtn_2.addEventListener("click", function () {
+		gameStage.muteBtn.addEventListener("click", function () {
 		
 		    window.isMuted = !window.isMuted;
 		
@@ -1221,7 +1480,7 @@ if (reversed == null) { reversed = false; }
 		            window.bgSoundInstance.paused = true;
 		        }
 		
-		        gameStage.muteBtn_2.gotoAndStop(1);
+		        gameStage.muteBtn.gotoAndStop(1);
 		
 		    } else {
 		        // 🔊 تشغيل الصوت
@@ -1231,13 +1490,148 @@ if (reversed == null) { reversed = false; }
 		
 		        window.playBG();
 		
-		        gameStage.muteBtn_2.gotoAndStop(0);
+		        gameStage.muteBtn.gotoAndStop(0);
 		    }
 		});
 	}
+	this.frame_7 = function() {
+		this.stop();
+		
+		var gameStage = this;
+		// ==============================
+		var path = gameStage.path_small_a;
+		
+		var startPos = { x: gameStage.start_dot_2.x, y: gameStage.start_dot_2.y };
+		var stop1Pos = { x: gameStage.stop_a_1.x,   y: gameStage.stop_a_1.y };
+		var stop2Pos = { x: gameStage.stop_a_2.x,   y: gameStage.stop_a_2.y };
+		var endPos   = { x: gameStage.end_dot_2.x,  y: gameStage.end_dot_2.y };
+		
+		// ==============================
+		var currentPhase = 1;
+		var isValidStart = false;
+		
+		// ==============================
+		function startSmallA(){
+		
+		    currentPhase = 1;
+		    startPhase1_smallA();
+		}
+		
+		// ==============================
+		// PHASE 1 (الدائرة)
+		// ==============================
+		function startPhase1_smallA(){
+		
+		    stage.removeAllEventListeners();
+		
+		    stage.on("stagemousedown", function(){
+		
+		        isValidStart = isInside(startPos, 80);
+		
+		        beginDraw_smallA();
+		
+		        stage.on("stagemouseup", function(){
+		
+		            stopDraw_smallA();
+		
+		            if(!hasDrawn) return;
+		
+		            if(!isValidStart){
+		                showFail();
+		                return;
+		            }
+		
+		            if(isInside(stop1Pos, 80)){
+		                saveDrawing();
+		                goNext(function(){
+		                    currentPhase = 2;
+		                    startPhase2_smallA();
+		                });
+		            }else{
+		                showFail();
+		            }
+		        });
+		    });
+		}
+		
+		// ==============================
+		// PHASE 2 (الخط)
+		// ==============================
+		function startPhase2_smallA(){
+		
+		    stage.removeAllEventListeners();
+		
+		    stage.on("stagemousedown", function(){
+		
+		        isValidStart = isInside(stop2Pos, 80);
+		
+		        beginDraw_smallA();
+		
+		        stage.on("stagemouseup", function(){
+		
+		            stopDraw_smallA();
+		
+		            if(!isValidStart){
+		                showFail();
+		                return;
+		            }
+		
+		            if(isInside(endPos, 100)){
+		                showSuccess();
+		            }else{
+		                showFail();
+		            }
+		        });
+		    });
+		}
+		
+		// ==============================
+		// DRAW
+		// ==============================
+		function beginDraw_smallA(){
+		
+		    stage.removeAllEventListeners("stagemousemove");
+		
+		    drawing = true;
+		    hasDrawn = false;
+		
+		    oldPos = gameStage.globalToLocal(stage.mouseX, stage.mouseY);
+		
+		    stage.on("stagemousemove", drawMove_smallA);
+		}
+		
+		function drawMove_smallA(){
+		
+		    if(!drawing) return;
+		
+		    var pos = gameStage.globalToLocal(stage.mouseX, stage.mouseY);
+		    var pt  = path.globalToLocal(stage.mouseX, stage.mouseY);
+		
+		    if(!path.hitTest(pt.x, pt.y)){
+		        stopDraw_smallA();
+		        return;
+		    }
+		
+		    hasDrawn = true;
+		
+		    drawLine.graphics
+		        .setStrokeStyle(28,"round","round")
+		        .beginStroke("#164966")
+		        .moveTo(oldPos.x, oldPos.y)
+		        .lineTo(pos.x, pos.y);
+		
+		    oldPos = pos;
+		    stage.update();
+		}
+		
+		function stopDraw_smallA(){
+		    drawing = false;
+		    stage.removeAllEventListeners("stagemousemove");
+		}
+	}
 
 	// actions tween:
-	this.timeline.addTween(cjs.Tween.get(this).call(this.frame_0).wait(1).call(this.frame_1).wait(1).call(this.frame_2).wait(3).call(this.frame_5).wait(1));
+	this.timeline.addTween(cjs.Tween.get(this).call(this.frame_0).wait(1).call(this.frame_1).wait(1).call(this.frame_2).wait(4).call(this.frame_6).wait(1).call(this.frame_7).wait(3));
 
 	// Layer_4
 	this.muteBtn = new lib.muteBtn();
@@ -1245,7 +1639,7 @@ if (reversed == null) { reversed = false; }
 	this.muteBtn.setTransform(253.5,275,1,1,0,0,0,35,35);
 	this.muteBtn._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.muteBtn).wait(1).to({_off:false},0).wait(5));
+	this.timeline.addTween(cjs.Tween.get(this.muteBtn).wait(1).to({_off:false},0).to({_off:true},5).wait(4));
 
 	// Layer_1
 	this.startBtn = new lib.startBtn();
@@ -1281,13 +1675,9 @@ if (reversed == null) { reversed = false; }
 	this.textEN_1.name = "textEN_1";
 	this.textEN_1.setTransform(1021,458.5,1,1,0,0,0,235,103.5);
 
-	this.fail = new lib.fail();
-	this.fail.name = "fail";
-	this.fail.setTransform(951.45,263.7,1,1,0,0,0,52,23.7);
-
-	this.success = new lib.success();
-	this.success.name = "success";
-	this.success.setTransform(951.45,263.7,1,1,0,0,0,52,23.7);
+	this.pointer_1 = new lib.Symbol225();
+	this.pointer_1.name = "pointer_1";
+	this.pointer_1.setTransform(849.2,537.05,1,1,29.9992);
 
 	this.start_dot = new lib.start_dot();
 	this.start_dot.name = "start_dot";
@@ -1296,6 +1686,10 @@ if (reversed == null) { reversed = false; }
 	this.stop_A_1 = new lib.stop_dot();
 	this.stop_A_1.name = "stop_A_1";
 	this.stop_A_1.setTransform(710.9,814.15,1.0002,1.0002,0,0,0,30,30.2);
+
+	this.pointer_2 = new lib.Symbol225();
+	this.pointer_2.name = "pointer_2";
+	this.pointer_2.setTransform(930.05,501.1,1,1,-29.9992);
 
 	this.stop_A_3 = new lib.stop_dot();
 	this.stop_A_3.name = "stop_A_3";
@@ -1309,6 +1703,10 @@ if (reversed == null) { reversed = false; }
 	this.nextBtn_2.name = "nextBtn_2";
 	this.nextBtn_2.setTransform(1566.4,914.7,1,1,180,0,0,51,44);
 	new cjs.ButtonHelper(this.nextBtn_2, 0, 1, 1);
+
+	this.pointer_3 = new lib.Symbol226();
+	this.pointer_3.name = "pointer_3";
+	this.pointer_3.setTransform(795.4,676.2);
 
 	this.end_dot = new lib.end_dot();
 	this.end_dot.name = "end_dot";
@@ -1340,15 +1738,42 @@ if (reversed == null) { reversed = false; }
 	this.nextBtn_3.setTransform(1566.4,914.7,1,1,180,0,0,51,44);
 	new cjs.ButtonHelper(this.nextBtn_3, 0, 1, 1);
 
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance},{t:this.startBtn}]}).to({state:[{t:this.textEN_1},{t:this.instance_1,p:{x:730}},{t:this.textAR_1},{t:this.closeBtn},{t:this.translateBtn},{t:this.nextBtn}]},1).to({state:[{t:this.stop_A_1},{t:this.start_dot},{t:this.success},{t:this.fail}]},1).to({state:[{t:this.stop_A_2},{t:this.stop_A_3},{t:this.success},{t:this.fail}]},1).to({state:[{t:this.stop_A_4},{t:this.end_dot},{t:this.success},{t:this.fail},{t:this.nextBtn_2}]},1).to({state:[{t:this.instance_1,p:{x:696}},{t:this.nextBtn_3},{t:this.textAR_2},{t:this.textEN_2},{t:this.translateBtn_2},{t:this.closeBtn_2}]},1).wait(1));
+	this.stop_a_1 = new lib.stop_dot();
+	this.stop_a_1.name = "stop_a_1";
+	this.stop_a_1.setTransform(1016.3,513.6,1.0002,1.0002,0,0,0,30.1,30.1);
+
+	this.start_dot_2 = new lib.start_dot();
+	this.start_dot_2.name = "start_dot_2";
+	this.start_dot_2.setTransform(969.35,476.05,1.4669,1.4669,0,0,0,20.5,20.5);
+
+	this.stop_a_2 = new lib.stop_dot();
+	this.stop_a_2.name = "stop_a_2";
+	this.stop_a_2.setTransform(1016.3,513.6,1.0002,1.0002,0,0,0,30.1,30.1);
+
+	this.end_dot_2 = new lib.end_dot();
+	this.end_dot_2.name = "end_dot_2";
+	this.end_dot_2.setTransform(1076.25,780.8,1.4669,1.4669,0,0,0,20.5,20.4);
+
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance},{t:this.startBtn}]}).to({state:[{t:this.textEN_1},{t:this.instance_1,p:{x:730}},{t:this.textAR_1},{t:this.closeBtn},{t:this.translateBtn},{t:this.nextBtn}]},1).to({state:[{t:this.stop_A_1},{t:this.start_dot},{t:this.pointer_1}]},1).to({state:[{t:this.stop_A_2},{t:this.stop_A_3},{t:this.pointer_2}]},1).to({state:[{t:this.stop_A_4},{t:this.end_dot},{t:this.pointer_3},{t:this.nextBtn_2}]},1).to({state:[{t:this.nextBtn_2},{t:this.stop_A_1},{t:this.start_dot},{t:this.pointer_1}]},1).to({state:[{t:this.instance_1,p:{x:696}},{t:this.nextBtn_3},{t:this.textAR_2},{t:this.textEN_2},{t:this.translateBtn_2},{t:this.closeBtn_2}]},1).to({state:[{t:this.start_dot_2},{t:this.stop_a_1}]},1).to({state:[{t:this.end_dot_2},{t:this.stop_a_2}]},1).to({state:[]},1).wait(1));
 
 	// Layer_5
+	this.fail = new lib.fail();
+	this.fail.name = "fail";
+	this.fail.setTransform(951.45,263.7,1,1,0,0,0,52,23.7);
+
+	this.success = new lib.success();
+	this.success.name = "success";
+	this.success.setTransform(951.45,263.7,1,1,0,0,0,52,23.7);
+
 	this.path_A = new lib.path_A();
 	this.path_A.name = "path_A";
 	this.path_A.setTransform(905.05,615,1,1,0,0,0,250,250);
-	this.path_A._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.path_A).wait(2).to({_off:false},0).to({_off:true},3).wait(1));
+	this.path_small_a = new lib.path_small_a();
+	this.path_small_a.name = "path_small_a";
+	this.path_small_a.setTransform(998.5,630.5,1,1,0,0,0,416.5,341.5);
+
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[]}).to({state:[{t:this.path_A},{t:this.success},{t:this.fail}]},2).to({state:[]},4).to({state:[{t:this.path_small_a}]},1).to({state:[]},2).wait(1));
 
 	// Layer_2
 	this.shape = new cjs.Shape();
@@ -1359,12 +1784,12 @@ if (reversed == null) { reversed = false; }
 	this.shape_1.graphics.f("#FFFFFF").s().p("Eh0ZA9uMAAAh7bMDozAAAMAAAB7bg");
 	this.shape_1.setTransform(900,600);
 
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.shape_1},{t:this.shape}]}).wait(6));
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.shape_1},{t:this.shape}]}).to({state:[]},9).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new lib.AnMovieClip();
-p.nominalBounds = new cjs.Rectangle(1054,804,592,192);
+p.nominalBounds = new cjs.Rectangle(0,0,1646,996);
 // library properties:
 lib.properties = {
 	id: '5D47BF6D9F723140BE63BFC152471A3F',
@@ -1374,7 +1799,7 @@ lib.properties = {
 	color: "#FFFFFF",
 	opacity: 1.00,
 	manifest: [
-		{src:"images/index_atlas_1.png?1773835783634", id:"index_atlas_1"}
+		{src:"images/index_atlas_1.png?1774796117622", id:"index_atlas_1"}
 	],
 	preloads: []
 };
